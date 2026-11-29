@@ -42,3 +42,4 @@ for (const signal of ['SIGTERM', 'SIGINT'] as const) {
     server.close(() => process.exit(0));
   });
 }
+const ciBroken = "intentional lint error";
